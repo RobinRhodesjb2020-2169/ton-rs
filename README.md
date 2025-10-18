@@ -90,3 +90,5 @@ pub(crate) async fn main() -> anyhow::Result<()> {
 If you face with some unclear parts or bugs, your can add a new example or improve documentation.
 
 If you implemented some general feature, please make sure it's covered by unit tests (except `TLClient` part, for sure it's hard to cover it by unit tests)
+
+<!-- Auto-update: 2025-10-18T10:54:46.097477 -->
